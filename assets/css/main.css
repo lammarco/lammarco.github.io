@@ -3281,22 +3281,6 @@ input, select, textarea {
 		z-index: 1;
 		overflow: hidden;
 	}
-
-		#wrapper > .bg {
-			position: absolute;
-			top: 0;
-			left: 0;
-			width: 100%;
-			height: 100%;
-			background-color: rgba(var(--overlaybg), .25);
-			background-blend-mode: normal;
-			background-image: url("../../res/physics/deltaphysics_title_screenshot.png"), url("../../res/bg_tile.png");
-			background-size: contain, auto;
-			background-position:top center, top center;
-			background-repeat: no-repeat, repeat;
-			background-attachment: scroll, scroll;
-			z-index: -1, -2;
-		}
 		
 		#wrapper > .bg-tint {
 		}
@@ -3307,25 +3291,36 @@ input, select, textarea {
 				height: 100vh;
 			}
 
+		
 		#wrapper.fade-in:before {
 			pointer-events: none;
-			-moz-transition: opacity 0.5s ease-in-out;
-			-webkit-transition: opacity 0.5s ease-in-out;
-			-ms-transition: opacity 0.5s ease-in-out;
-			transition: opacity 0.5s ease-in-out;
-			background: var(--darktext);
+			-moz-transition: opacity 0.5s ease;
+			-webkit-transition: opacity 0.5s ease;
+			-ms-transition: opacity 0.5s ease;
+			transition: opacity 0.5s ease;
+			/* background: var(--darktext); */
 			content: '';
 			display: block;
 			height: 100%;
 			left: 0;
-			opacity: 0;
-			position: fixed;
+			/* opacity: 0; */
+			/* position: fixed; */
 			top: 0;
 			width: 100%;
 		}
+		
+		#wrapper:before {
+			opacity:2%;
+			background-image: url("../../res/bg_tile.png");
+			background-repeat: repeat;
+			background-position: top center;
+			z-index: -1;
+			
+			position:absolute;
+		}
 
 		body.is-preload #wrapper.fade-in:before {
-			opacity: 1;
+			opacity: 0;
 		}
 
 		@media screen and (orientation: portrait) {
