@@ -2620,24 +2620,22 @@ input, select, textarea {
 			display: block;
 		}
 
-		.image.left, .image.right, .video.left, .video.right {
-			max-width: 45%;
+		.image.left, .image.right, .video.left, .video.right, div.left, div.right {
+			max-width: 48%;
 		}
 
 			.image.left img, .image.right img, .video.left video, .video.right video {
 				width: 100%;
 			}
 
-		.image.left, .video.left {
+		.image.left, .video.left, div.left {
 			float: left;
-			margin: 0 1rem 2rem 0;
-			top: 0.75rem;
+			margin: 0 1% 2rem 1%;
 		}
 
-		.image.right, .video.right {
+		.image.right, .video.right, div.right {
 			float: right;
-			margin: 0 0 1rem 2rem;
-			top: 0.75rem;
+			margin: 0 0 2rem 1%;
 		}
 
 		.image.fit, .video.fit {
@@ -2673,8 +2671,8 @@ input, select, textarea {
 				width: 100%;
 			}
 
-		@media screen and (max-width: 736px) {
-			.image.left, .video.left, .image.right, .video.right {
+		@media screen and (max-width: 980px) {
+			.image.left, .video.left, .image.right, .video.right, div.left, div.right  {
 				margin: 0 0.5rem 1rem 0.5rem;
 				max-width: 100%;
 				float: none;
@@ -3784,14 +3782,14 @@ input, select, textarea {
 			#main > .posts > article > .pad-5 {
 				padding: 0 5rem;
 			}
-
+			/* 
 			#main > .posts > article:nth-child(2n+1) > content {
 				-moz-flex-direction: row-reverse;
 				-webkit-flex-direction: row-reverse;
 				-ms-flex-direction: row-reverse;
 				flex-direction: row-reverse;
 			}
-			
+			 */
 			#main > .posts > article > content > .media {
 				width: 45%;
 				-moz-order: 1;
