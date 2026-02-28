@@ -9,7 +9,7 @@
 	var	$window = $(window),
 		$body = $('body'),
 		$wrapper = $('#wrapper'),
-		$header = $('#header'),
+		$header = $('#intro'),
 		$nav = $('#nav'),
 		$main = $('#main'),
 		$navPanelToggle, $navPanel, $navPanelInner,
@@ -40,14 +40,14 @@
 		
 	// Top Button.
 		$topButton = $(
-			'<a href="#header" id="topButton"></a>'
+			'<a href="#intro" id="topButton"></a>'
 		).appendTo($wrapper);
 			
 	// Nav Panel.
 
 		// Toggle.
 			$navPanelToggle = $(
-				'<a href="#navPanel" id="navPanelToggle">Menu</a>'
+				'<a href="#intro" id="navPanelToggle">Menu</a>'
 			)
 				.appendTo($wrapper);
 
