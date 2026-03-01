@@ -42,18 +42,72 @@
 							<article id="physics" class="post">
 								<header>
 									<h2><a href="https://macrotree.itch.io/deltaphysics-demo" target="_blank">DeltaPhysics</a></h2>
-									<h4>Summer 2021 - Ongoing | Role: Solo Developer</h4>
+									<h4>Summer 2021 - Ongoing | Role: Developer</h4>
 								</header>
 								
 								<content>
 									<video class="video left" muted loop playsinline controls>
 										<source src="../res/physics/physics_catapult.mp4">
 										This browser does not support HTML5 video.
-										<a href="../res/physics/physics_catapult.mp4" target="_blank">Click to view MP4</a>
+										<a href="../res/physics/physics_catapult.mp4" target="_blank">Click to view physics_catapult.mp4</a>
 									</video>
 									
 									<div class="right">
-										<p class="caption bottom-overlay">Early concept, showcasing nonlinear exploration with movement upgrades.</p>
+										<h4 class="align-left">Early concept</h4>
+										<p class="align-left">Long-term Unity C# self-improvement project &mdash;
+															to redesign <a href="https://macrotree.itch.io/forceslinger">a previous platformer</a>
+															into a professional Metroidvania. Video showcases various movement upgrades traversing the same room in differing directions and styles.
+										</p>
+									</div>
+								</content>
+								
+								<content>
+									<video class="video left" muted loop playsinline controls>
+										<source src="../res/physics/physics_rope.mp4">
+										This browser does not support HTML5 video.
+										<a href="../res/physics/physics_rope.mp4" target="_blank">Click to view physics_rope.mp4</a>
+									</video>
+									
+									<div class="right">
+										<h4 class="align-left">Design and Implementation</h4>
+										<p class="align-left">With a theme as unusual as physics, designing movement upgrades and levels was anything but simple.
+																While surprising amounts of design space and many proven predecessors exist, <u>unique yet fun ideas required deep research and experimentation.</u>
+															<br><br>For example, tens of iterations went into creating the detachable, performant, and physically simulated rope showcased here.
+										</p>
+									</div>
+								</content>
+								
+								<content>
+									<video class="video left" muted loop playsinline controls>
+										<source src="../res/physics/physics_gears.mp4">
+										This browser does not support HTML5 video.
+										<a href="../res/physics/physics_gears.mp4" target="_blank">Click to view physics_gears.mp4</a>
+									</video>
+									
+									<div class="right">
+										<h4 class="align-left">Testing Robust Systems</h4>
+										<p class="align-left">Implentation was nowhere close to the full development cycle. During the iterative process, new changes and features were frequently tested for unexpected behaviors.
+															For the rope, testing considered how it stretched, how much weight it could withstand, how did it affect platforming, etc.
+															<br><br>Meanwhile, the planetary gear system also had setups to confirm and replicate its behaviors, as showcased here.
+															Those familiar with videogame physics might realize the difficulties in resolving discrete time, multi-body constraints.
+										</p>
+									</div>
+								</content>
+								
+								<content>
+									<video class="video left" muted loop playsinline controls>
+										<source src="../res/physics/physics_tools.mp4">
+										This browser does not support HTML5 video.
+										<a href="../res/physics/physics_tools.mp4" target="_blank">Click to view physics_tools.mp4</a>
+									</video>
+									
+									<div class="right">
+										<h4 class="align-left">Custom Tools</h4>
+										<p class="align-left">Many iterations demanded the need for rapid prototyping. 
+															While built-in methods were functional enough, taking advantage of Unity's custom editor systems automated steps and sped up productivity.
+															As showcased in the video comparison, dragging multiple points around was simplified to a few settings and clicks!
+															<br><br> Another application of custom editors was exposing custom data structures. Having in-editor access allowed more clarity in setting up map systems, player data, etc.
+										</p>
 									</div>
 								</content>
 								
@@ -63,47 +117,11 @@
 									</a>
 									
 									<div class="right">
-										<p class="caption bottom-overlay">Documentation for advanced player movement, to help identify sequence breaks throughout the interconnected world.</p>
+										<h4 class="align-left">Documentation</h4>
+										<p class="align-left">With level design as complex as a Metroidvania's nonlinear interconnectivity, documentation was key to tracking player capability.
+															<br><br>Of course, the screenshot is only a snippet of a growing list, containing not only possible exploits, but various design decisions with corresponding motivations.</p>
 									</div>
 								</content>
-								
-								<content>
-									<video class="video left" muted loop playsinline controls>
-										<source src="../res/physics/breakable_rope.mp4">
-										This browser does not support HTML5 video.
-										<a href="../res/physics/breakable_rope.mp4" target="_blank">Click to view MP4</a>
-									</video>
-									
-									<div class="right">
-										<p class="caption bottom-overlay">Early tech demo for rope functionality.</p>
-									</div>
-								</content>
-								
-								<content>
-									<video class="video left" muted loop playsinline controls>
-										<source src="../res/physics/physics_tools.mp4">
-										This browser does not support HTML5 video.
-										<a href="../res/physics/physics_tools.mp4" target="_blank">Click to view MP4</a>
-									</video>
-									
-									<div class="right">
-										<p class="caption bottom-overlay">Demo for custom editor tools.</p>
-									</div>
-								</content>
-								
-								<text class="pad-5">
-									<p class="align-left">
-										Long-term Unity C# self-improvement project &mdash; to redesign <a href="https://macrotree.itch.io/forceslinger">my previous platformer</a>
-										into a professional Metroidvania:
-									</p>
-									
-									<ul>
-										<li class="align-left">Created custom editor tools to extend SpriteShape2D functionality, increasing level design productivity by simplifying intermediate steps.</li> 
-										<li class="align-left">Iterated and implemented ability upgrades that all interact with each other, allowing organic yet nuanced player movement.</li> 
-										<li class="align-left">Fine-tuned physics forces using vector math for mechanical polish, including state-dependent acceleration, adjusted jump curves, input grace times, etc.</li> 
-										<li class="align-left">Documented capabilities of traversal upgrades, to help flowchart and address the complexity of an interconnected, nonlinear map.</li> 
-									</ul>
-								</text>
 								
 								<ul class="actions special">
 									<li><a href="https://macrotree.itch.io/delta-physics-prototype" target="_blank" class="button large">Play the Game</a></li>
