@@ -3821,7 +3821,7 @@ input, select, textarea {
 
 			/*causes posts to line up side-by-side, messing up layout*/
 			@media screen and (max-width: 980px) {
-				#main > .posts > article:nth-child(2n+1) > content {
+				#main > .posts > article > content {
 					-moz-flex-direction: column;
 					-webkit-flex-direction: column;
 					-ms-flex-direction: column;
@@ -3832,9 +3832,6 @@ input, select, textarea {
 					width: 100%;
 				}
 				
-				.twitter-embed{
-					width: 100%;
-				}
 				/*
 				#main > .posts > * {
 					width: 50%;
